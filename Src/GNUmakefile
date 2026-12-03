@@ -13,7 +13,7 @@ USE_CUDA      = FALSE
 
 # Executable
 # Uncomment the desired exec
-EBASE		= template
+#EBASE		= template
 #EBASE		= convert2hdf5
 #EBASE         = grad
 #EBASE		= jpdf
@@ -35,7 +35,7 @@ EBASE		= template
 
 #STREAM TOOLS - need combining/fixing/work
 #EBASE         = stream
-#EBASE         = partStream
+EBASE         = partStream
 #EBASE         = stream2plt
 #EBASE         = sampleStreamlines
 #EBASE         = streamScatter

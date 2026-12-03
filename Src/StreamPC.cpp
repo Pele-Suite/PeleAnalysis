@@ -36,7 +36,8 @@ StreamParticleContainer(int                                 a_nPtsOnStrm,
 
 void
 StreamParticleContainer::
-InitParticles (const Vector<Vector<Real>>& locs)
+InitParticles (const Vector<Vector<Real>>& locs,
+               bool bi_directional)
 {
   BL_PROFILE("StreamParticleContainer::InitParticles");
 
@@ -56,7 +57,8 @@ InitParticles (const Vector<Vector<Real>>& locs)
       // Keep track of pairs of lines
       Array<Long,2> ppair = {ParticleType::NextID(), ParticleType::NextID()};
 
-      for (int i_part=0; i_part<2; i_part++)
+      int i_max = bi_directional ? 2 : 1;
+      for (int i_part=0; i_part<i_max; i_part++)
       {
         ParticleType p;
         p.id()  = ppair[i_part];

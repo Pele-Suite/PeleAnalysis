@@ -183,7 +183,8 @@ main (int   argc,
 
     auto locs = GetSeedLocations(spc);
 
-    spc.InitParticles(locs);
+    bool bi_directional = false;
+    spc.InitParticles(locs, bi_directional);
 
     Real hRK = 0.1; pp.query("hRK",hRK);
     AMREX_ALWAYS_ASSERT(hRK>=0 && hRK<=0.5);

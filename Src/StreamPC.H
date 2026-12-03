@@ -26,7 +26,7 @@ public:
                            const amrex::Vector<amrex::BoxArray>            & a_bas,
                            const amrex::Vector<int>                        & a_rrs);
 
-  void InitParticles(const amrex::Vector<amrex::Vector<amrex::Real>>& a_locs);
+  void InitParticles(const amrex::Vector<amrex::Vector<amrex::Real>>& a_locs, bool bi_directional = true);
 
   void SetParticleLocation(int a_streamPos, int a_nGrow);
 
