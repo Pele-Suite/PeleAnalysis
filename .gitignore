@@ -45,3 +45,39 @@ TAGS
 plt*
 chk*
 
+
+# thermodiffusive-lens workflow: build products, scratch tables, test output
+Src/JUNK/
+Src/*.dat
+Src/Backtrace.*
+Src/tmp_build_dir/
+Src/*.ex
+amr_test_logs/
+amrComplex_mpi_test/
+amrComplex_shape_test/
+amrContour_mef_test/
+amrGradStats_test/
+lens_*/
+Docs/*.aux
+Docs/*.log
+Docs/*.out
+Docs/*.toc
+
+Docs/commitmsgs/
+Docs/reeb-additions-from-newmachine.md
+
+Docs/commitmsgs/
+
+# Scratch left by the build-and-test harness and by interrupted runs.
+Tools/_stale_logs_from_guard_check/
+Tools/work_*/
+
+Docs/figs/*.png
+!Docs/figs/*.pdf
+
+# Test workdirs left by the curvature suite and by hand runs.
+amrCurvature_test/
+Claude outputs/
+
+# Hand-moved bundle of reduction tables for transferring between machines.
+reference_tables/
