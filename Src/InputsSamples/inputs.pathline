@@ -1,0 +1,20 @@
+# partStream in pathline mode: Lagrangian paths through a steady plotfile,
+# with time and sampled fields stored at each point.
+# Run: ./partStream2d.llvm.ex InputsSamples/inputs.pathline infile=<plotfile>
+mode        = pathline
+seedRakeL   = 0.0005 0.00005
+seedRakeR   = 0.0005 0.0012
+seedRakeNum = 8
+Nsteps      = 1000          # points stored per line (lines stop early at the boundary)
+hRK         = 0.5           # integration step = hRK * finest dx of path length (adaptive dt = step/|u|)
+nSubSteps   = 10            # integration steps per stored point
+sample_vars = temp Y(OH) HeatRelease x_velocity y_velocity
+tecPrecision = 12
+outfile     = pathPlt
+tecfile     = path.dat
+# Optional:
+# dt = 2e-7                 # fixed physical time step instead of the adaptive one
+# t_max = 5e-4              # stop each line at this |time|
+# dt_max = 1e-5             # cap on the adaptive step
+# bi_directional = 1        # also integrate backward (negative time)
+# exact_level = 0           # the original level handling (particles may lag on coarse levels)
